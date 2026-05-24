@@ -21,9 +21,7 @@ The Job Portal project aims to create a robust and user-friendly platform for jo
   
 ## Implemented Functionalities:
 
-- **Home Page**: Provides an overview of the portal with easy navigation to other sections.
-
-![Home](https://github.com/hey-its-d2t2/Job-Portal/assets/63626210/8a550992-bacb-40eb-acf5-82806264d91d)
+- **Home Page**: Provides an overview of the portal with easy navigation to other section.
 
 
 - ## **User Authentication**:
